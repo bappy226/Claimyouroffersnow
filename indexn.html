@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claim Exclusive Offers | High-Converting Rewards Landing Page</title>
+  <meta name="description" content="Claim exclusive rewards and offers now with bold, high-converting CTA cards. Explore featured offers and tap Claim Now to proceed." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root{
+      --bg1:#0b1020;
+      --bg2:#121a35;
+      --ink:#eaf0ff;
+      --muted:#b7c2e3;
+      --accent:#ffcc33;
+      --accent2:#7c3aed;
+      --hot:#ff4d6d;
+      --cool:#20e3b2;
+    }
+    html{scroll-behavior:smooth}
+    body{
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 204, 51, 0.16), transparent 25%),
+        radial-gradient(circle at 80% 10%, rgba(124, 58, 237, 0.24), transparent 25%),
+        radial-gradient(circle at 70% 80%, rgba(32, 227, 178, 0.12), transparent 22%),
+        linear-gradient(135deg, var(--bg1), var(--bg2) 58%, #0a1228);
+      color: var(--ink);
+    }
+    .grain:before{
+      content:"";
+      position:fixed; inset:0;
+      pointer-events:none;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.08'/%3E%3C/svg%3E");
+      mix-blend-mode:soft-light;
+    }
+    .glow{
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.08), 0 18px 50px rgba(0,0,0,0.35), 0 0 35px rgba(255,204,51,0.08);
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.05));
+      border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(16px);
+    }
+    .shine{
+      position:relative;
+      overflow:hidden;
+    }
+    .shine:after{
+      content:"";
+      position:absolute;
+      inset:-40% -20%;
+      background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.20) 50%, transparent 70%);
+      transform: translateX(-55%) rotate(8deg);
+      animation: sweep 5.5s linear infinite;
+      pointer-events:none;
+    }
+    @keyframes sweep{
+      0%{transform:translateX(-65%) rotate(8deg)}
+      100%{transform:translateX(65%) rotate(8deg)}
+    }
+    .pulse{
+      animation: pulse 1.8s ease-in-out infinite;
+    }
+    @keyframes pulse{
+      0%,100%{transform:scale(1)}
+      50%{transform:scale(1.02)}
+    }
+  </style>
+</head>
+<body class="grain min-h-screen text-slate-100">
+  <div class="fixed inset-0 pointer-events-none opacity-40">
+    <div class="absolute-top-24-left-24 h-80 w-80 rounded-full bg-fuchsia-500 blur-3xl"></div>
+    <div class="absolute top-24 right-0 h-96 w-96 rounded-full bg-amber-400 blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/3 h-72 w-72 rounded-full bg-emerald-400 blur-3xl"></div>
+  </div>
+
+  <header class="relative z-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6">
+      <div class="card glow rounded-3xl px-5 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="h-12 w-12 rounded-2xl bg-gradient-to-br from-amber-300 via-orange-500 to-fuchsia-600 flex items-center justify-center shadow-lg shadow-amber-500/30">
+            <i data-lucide="sparkles" class="h-6 w-6 text-white"></i>
+          </div>
+          <div>
+            <p class="text-xs uppercase tracking-[0.35em] text-amber-200/90">Instant Claims Hub</p>
+            <h1 class="text-lg sm:text-xl font-black leading-tight">High-converting rewards and job offers</h1>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 flex-wrap">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-slate-200 border border-white/10">
+            <i data-lucide="zap" class="h-4 w-4 text-amber-300"></i>
+            Fast access. Bold CTAs. Clear offers.
+          </div>
+          <a href="#offers" class="inline-flex items-center gap-2 rounded-full bg-amber-400 px-5 py-3 font-extrabold text-slate-950 transition hover:scale-[1.03] hover:bg-amber-300">
+            Explore Offers
+            <i data-lucide="arrow-down-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-10 pb-12">
+      <div class="grid lg:grid-cols-[1.15fr_0.85fr] gap-8 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-amber-300/10 px-4 py-2 text-sm text-amber-100 mb-5">
+            <i data-lucide="badge-percent" class="h-4 w-4"></i>
+            Premium offers designed for immediate action
+          </div>
+          <h2 class="text-4xl sm:text-6xl font-black leading-[0.95] tracking-tight">
+            Turn attention into
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-pink-400 to-cyan-300">claims right now.</span>
+          </h2>
+          <p class="mt-6 max-w-2xl text-base sm:text-lg text-slate-300 leading-8">
+            Browse every featured offer below. Each card includes the full offer name, a strong visual hierarchy, and a prominent <span class="font-bold text-white">Claim Now</span> button linked to the corresponding tracking URL.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <div class="rounded-2xl bg-white/8 border border-white/10 px-4 py-3">
+              <p class="text-xs uppercase tracking-widest text-slate-400">Featured</p>
+              <p class="font-bold text-lg">7 Offers</p>
+            </div>
+            <div class="rounded-2xl bg-white/8 border border-white/10 px-4 py-3">
+              <p class="text-xs uppercase tracking-widest text-slate-400">Conversion Focus</p>
+              <p class="font-bold text-lg">Bold CTAs</p>
+            </div>
+            <div class="rounded-2xl bg-white/8 border border-white/10 px-4 py-3">
+              <p class="text-xs uppercase tracking-widest text-slate-400">Experience</p>
+              <p class="font-bold text-lg">Modern + Vibrant</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card glow shine rounded-[2rem] p-5 sm:p-6 relative overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-white/5"></div>
+          <div class="relative">
+            <img data-ai="generate" data-slot="hero" data-prompt="A vibrant modern promotional dashboard scene with glowing reward cards, abstract neon shapes, premium digital marketing aesthetic, no text overlays" data-ar="16:9" src="https://cdn.landing-page.io/ai-landingpage/html-generate/91cd47d7-afda-479f-b46c-ed0ca8d9975c/images/hero-fa9ab95d82a04a618e2c3dcd69da5a8f.png" alt="Vibrant promotional illustration" class="w-full h-72 object-cover rounded-2xl border border-white/10" />
+            <div class="mt-5 grid grid-cols-3 gap-3 text-center">
+              <div class="rounded-2xl bg-emerald-400/15 border border-emerald-300/20 p-3">
+                <p class="text-xl font-black text-emerald-300">01</p>
+                <p class="text-xs text-slate-300 mt-1">Choose an offer</p>
+              </div>
+              <div class="rounded-2xl bg-fuchsia-400/15 border border-fuchsia-300/20 p-3">
+                <p class="text-xl font-black text-fuchsia-300">02</p>
+                <p class="text-xs text-slate-300 mt-1">Tap Claim Now</p>
+              </div>
+              <div class="rounded-2xl bg-amber-400/15 border border-amber-300/20 p-3">
+                <p class="text-xl font-black text-amber-300">03</p>
+                <p class="text-xs text-slate-300 mt-1">Proceed instantly</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offers" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-16">
+      <div class="flex items-end justify-between gap-4 mb-6">
+        <div>
+          <p class="text-xs uppercase tracking-[0.35em] text-amber-200/80">Available offers</p>
+          <h3 class="text-2xl sm:text-3xl font-black mt-2">Claim each offer below</h3>
+        </div>
+        <div class="hidden md:flex items-center gap-2 text-sm text-slate-300">
+          <i data-lucide="mouse-pointer-2" class="h-4 w-4 text-cyan-300"></i>
+          Tap any card to open its tracking link
+        </div>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+        <article class="card glow rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[250px] border-amber-300/20">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-2 rounded-full bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-200 border border-amber-300/20">
+                <i data-lucide="crown" class="h-3.5 w-3.5"></i> Featured
+              </span>
+              <span class="text-xs text-slate-400">Offer 1</span>
+            </div>
+            <h4 class="mt-4 text-2xl font-black leading-tight">UpLevelRewards - Costco $750</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A standout reward offer with a premium headline and a strong call to action for immediate claims.</p>
+          </div>
+          <a class="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-amber-400 px-5 py-4 font-black text-slate-950 transition hover:scale-[1.02] hover:bg-amber-300 pulse" href="https://aff2sweeps.com/go?c=6345&p=54222&sid=Nolan" target="_blank" rel="noopener noreferrer">
+            Claim Now
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+          </a>
+        </article>
+
+        <article class="card glow rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[250px] border-fuchsia-300/20">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-2 rounded-full bg-fuchsia-400/15 px-3 py-1 text-xs font-bold text-fuchsia-200 border border-fuchsia-300/20">
+                <i data-lucide="flame" class="h-3.5 w-3.5"></i> Hot
+              </span>
+              <span class="text-xs text-slate-400">Offer 2</span>
+            </div>
+            <h4 class="mt-4 text-2xl font-black leading-tight">UpLevelRewards - Cash $1000</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A high-intent cash offer framed for maximum click-through and direct action.</p>
+          </div>
+          <a class="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-fuchsia-400 px-5 py-4 font-black text-white transition hover:scale-[1.02] hover:bg-fuchsia-300" href="https://aff2sweeps.com/go?c=6344&p=54222&sid2=Akira" target="_blank" rel="noopener noreferrer">
+            Claim Now
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+          </a>
+        </article>
+
+        <article class="card glow rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[250px] border-cyan-300/20">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-2 rounded-full bg-cyan-400/15 px-3 py-1 text-xs font-bold text-cyan-200 border border-cyan-300/20">
+                <i data-lucide="briefcase-business" class="h-3.5 w-3.5"></i> Career
+              </span>
+              <span class="text-xs text-slate-400">Offer 3</span>
+            </div>
+            <h4 class="mt-4 text-2xl font-black leading-tight">MyFancyJobs - Waste Management</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A job-themed offer presented with bold clarity and a straightforward claim path.</p>
+          </div>
+          <a class="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-cyan-300 px-5 py-4 font-black text-slate-950 transition hover:scale-[1.02] hover:bg-cyan-200" href="https://aff2sweeps.com/go?c=6343&p=54222&sid=&sid3=Loid" target="_blank" rel="noopener noreferrer">
+            Claim Now
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+          </a>
+        </article>
+
+        <article class="card glow rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[250px] border-emerald-300/20">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-2 rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-bold text-emerald-200 border border-emerald-300/20">
+                <i data-lucide="gift" class="h-3.5 w-3.5"></i> Gift
+              </span>
+              <span class="text-xs text-slate-400">Offer 4</span>
+            </div>
+            <h4 class="mt-4 text-2xl font-black leading-tight">Everyday Winner - Amazon Gift Card</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A universally appealing gift card offer with a premium, conversion-first presentation.</p>
+          </div>
+          <a class="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-400 px-5 py-4 font-black text-slate-950 transition hover:scale-[1.02] hover:bg-emerald-300" href="https://aff2sweeps.com/go?c=5494&p=54222&sid4=RTR" target="_blank" rel="noopener noreferrer">
+            Claim Now
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+          </a>
+        </article>
+
+        <article class="card glow rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[250px] border-orange-300/20">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-2 rounded-full bg-orange-400/15 px-3 py-1 text-xs font-bold text-orange-200 border border-orange-300/20">
+                <i data-lucide="badge-dollar-sign" class="h-3.5 w-3.5"></i> Money
+              </span>
+              <span class="text-xs text-slate-400">Offer 5</span>
+            </div>
+            <h4 class="mt-4 text-2xl font-black leading-tight">BuildDreamCareer - StimMoney</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-300">An attention-grabbing money-focused offer with an energetic and direct conversion layout.</p>
+          </div>
+          <a class="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-orange-400 px-5 py-4 font-black text-slate-950 transition hover:scale-[1.02] hover:bg-orange-300" href="https://aff2survey.com/go?c=5785&p=54222&sid=Redemption" target="_blank" rel="noopener noreferrer">
+            Claim Now
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+          </a>
+        </article>
+
+        <article class="card glow rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[250px] border-rose-300/20">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-2 rounded-full bg-rose-400/15 px-3 py-1 text-xs font-bold text-rose-200 border border-rose-300/20">
+                <i data-lucide="wallet-cards" class="h-3.5 w-3.5"></i> Cash App
+              </span>
+              <span class="text-xs text-slate-400">Offer 6</span>
+            </div>
+            <h4 class="mt-4 text-2xl font-black leading-tight">RewardZinga - $750 CashApp</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A fast-moving payout style offer, presented with striking contrast and a decisive CTA.</p>
+          </div>
+          <a class="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-rose-400 px-5 py-4 font-black text-white transition hover:scale-[1.02] hover:bg-rose-300" href="https://aff2sweeps.com/go?c=6147&p=54222&sid4=Marmaid" target="_blank" rel="noopener noreferrer">
+            Claim Now
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+          </a>
+        </article>
+
+        <article class="card glow rounded-[1.75rem] p-5 flex flex-col justify-between min-h-[250px] border-violet-300/20 md:col-span-2 xl:col-span-1">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-2 rounded-full bg-violet-400/15 px-3 py-1 text-xs font-bold text-violet-200 border border-violet-300/20">
+                <i data-lucide="shopping-bag" class="h-3.5 w-3.5"></i> Retail
+              </span>
+              <span class="text-xs text-slate-400">Offer 7</span>
+            </div>
+            <h4 class="mt-4 text-2xl font-black leading-tight">BuildDreamCareer - Dollar Tree</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A retail-oriented offer with a clean card design and a bold claim action.</p>
+          </div>
+          <a class="mt-5 inline-flex items-center justify-center gap-2 rounded-2xl bg-violet-400 px-5 py-4 font-black text-white transition hover:scale-[1.02] hover:bg-violet-300" href="https://aff4jobs.com/go?c=6194&p=54222&sid3=Hectic" target="_blank" rel="noopener noreferrer">
+            Claim Now
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-20">
+      <div class="card glow rounded-[2rem] p-6 sm:p-8 lg:p-10 flex flex-col lg:flex-row gap-8 lg:items-center lg:justify-between">
+        <div class="max-w-2xl">
+          <p class="text-xs uppercase tracking-[0.35em] text-amber-200/80">Why this page converts</p>
+          <h3 class="mt-3 text-3xl sm:text-4xl font-black">Every offer is impossible to miss.</h3>
+          <p class="mt-4 text-slate-300 leading-8">
+            Distinct visuals, full offer names, and one dominant action per card keep the user focused on clicking through.
+            The layout is optimized for scanning, tapping, and converting across mobile and desktop.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full lg:w-auto">
+          <div class="rounded-2xl bg-white/8 border border-white/10 p-4">
+            <p class="font-bold text-lg">Clear hierarchy</p>
+            <p class="text-sm text-slate-300 mt-1">Offer first, CTA second</p>
+          </div>
+          <div class="rounded-2xl bg-white/8 border border-white/10 p-4">
+            <p class="font-bold text-lg">Strong contrast</p>
+            <p class="text-sm text-slate-300 mt-1">Bright buttons, dark canvas</p>
+          </div>
+          <div class="rounded-2xl bg-white/8 border border-white/10 p-4">
+            <p class="font-bold text-lg">Direct action</p>
+            <p class="text-sm text-slate-300 mt-1">One click to claim now</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-sm text-slate-400">
+      <p>Conversion-focused offer hub.</p>
+      <p class="flex items-center gap-2"><i data-lucide="shield-check" class="h-4 w-4 text-emerald-300"></i> Designed for fast engagement and clear navigation.</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!-- UTM TRACKING SCRIPT: Appends UTM parameters to all external offer links -->
+  <script>
+    (function() {
+      // 1. Capture UTM parameters from the current page URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const utmSource = urlParams.get('utm_source');
+      const utmMedium = urlParams.get('utm_medium');
+      const utmCampaign = urlParams.get('utm_campaign');
+
+      // Exit if no UTM parameters are found (e.g., a direct visitor)
+      if (!utmSource && !utmMedium && !utmCampaign) return;
+
+      // 2. Find all "Claim Now" external links (aff2sweeps, aff2survey, aff4jobs)
+      const allLinks = document.querySelectorAll('a');
+      const offerDomains = ['aff2sweeps.com', 'aff2survey.com', 'aff4jobs.com'];
+
+      allLinks.forEach(link => {
+        let originalUrl = link.getAttribute('href');
+        if (!originalUrl) return;
+
+        // Check if this link points to an offer network
+        const isOfferLink = offerDomains.some(domain => originalUrl.includes(domain));
+        if (!isOfferLink) return;
+
+        try {
+          // 3. Append UTMs to the existing URL
+          let newUrl = new URL(originalUrl);
+          if (utmSource) newUrl.searchParams.set('utm_source', utmSource);
+          if (utmMedium) newUrl.searchParams.set('utm_medium', utmMedium);
+          if (utmCampaign) newUrl.searchParams.set('utm_campaign', utmCampaign);
+          // Optional: add a timestamp for unique click ID
+          newUrl.searchParams.set('click_timestamp', Date.now());
+
+          // Update the link href
+          link.setAttribute('href', newUrl.toString());
+          console.log('[UTM Tracker] Updated:', originalUrl, '→', newUrl.toString());
+        } catch (e) {
+          console.warn('[UTM Tracker] Could not parse URL:', originalUrl);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
